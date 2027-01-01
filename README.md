@@ -2,9 +2,9 @@
 
 বাংলা ভাষার TA/DA বিল তৈরির স্ট্যাটিক ওয়েব অ্যাপ। Kotlin + Compose Multiplatform (Wasm), **Gradle ছাড়া** (Kotlin Toolchain)। কোনো সার্ভার বা ডেটাবেস নেই; তথ্য থাকে ব্রাউজারের localStorage-এ।
 
-## অবস্থা: প্রথম build এখনও যাচাই হয়নি
+## অবস্থা
 
-Kotlin কোডটি compile বা test করে দেখা হয়নি (লেখার পরিবেশে Kotlin লাইব্রেরি নামানো যায়নি)। Kotlin Toolchain এখনও Alpha। প্রথম GitHub Actions রানে ত্রুটি এলে log দেখে ঠিক করতে হবে।
+Kotlin 2.5.0, Compose Multiplatform 1.13.0, Kotlin Toolchain। GitHub Actions প্রতিটি push-এ ইউনিট টেস্ট, release build ও ব্রাউজার স্মোক টেস্ট (`ci/smoke.js`) চালায়। ফরমে হাতে লেখা, বোতাম চাপা, মোবাইল লেআউট ও PDF-এ যুক্তাক্ষর চোখে দেখে পরীক্ষা করা বাকি।
 
 ## স্থাপত্য
 
@@ -32,7 +32,7 @@ Kotlin কোডটি compile বা test করে দেখা হয়ন�
    git remote add origin https://github.com/<user>/<repo>.git
    git push -u origin main
    ```
-3. Repository → **Settings → Pages → Source: GitHub Actions**।
+3. Repository → **Settings → Pages → Source: GitHub Actions**। ফ্রি GitHub অ্যাকাউন্টে Pages-এর জন্য repository **Public** হতে হবে।
 4. **Actions** ট্যাবে build শেষ হলে সাইট: `https://<user>.github.io/<repo>/`
 
 ## নিজের কম্পিউটারে চালানো

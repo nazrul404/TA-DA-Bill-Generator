@@ -24,6 +24,7 @@ server.listen(8099, async () => {
     const page = await context.newPage();
     const errors = [];
     page.on('pageerror', e => errors.push(String(e)));
+    context.on('response', r => { if (r.status() >= 400) errors.push(r.status() + ' ' + r.url()); });
     page.on('console', m => { if (m.type() === 'error') errors.push(m.text()); });
     const url = 'http://localhost:8099/repo/';
     const loaded = () => page.waitForSelector('#loading', { state: 'detached', timeout: 60000 });
