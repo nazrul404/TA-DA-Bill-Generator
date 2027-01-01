@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "bills": [
+    {
+      "id": "TD-sample-1",
+      "finalized": false,
+      "updatedAt": 1,
+      "createdAt": 1,
+      "office": "নমুনা সরকারি দপ্তর",
+      "name": "মোঃ নমুনা ব্যবহারকারী",
+      "designation": "সহকারী পরিচালক",
+      "employeeId": "SAMPLE-001",
+      "payGrade": "9",
+      "basicPay": "30000",
+      "billNo": "TADA/2027/001",
+      "billDate": "10-01-2027",
+      "purpose": "মাঠ পর্যায়ের কার্যালয় পরিদর্শন",
+      "orderNo": "নমুনা-আদেশ-১২",
+      "orderDate": "02-01-2027",
+      "tourPlace": "চট্টগ্রাম",
+      "startPlace": "ঢাকা",
+      "startDate": "05-01-2027",
+      "startTime": "07:00",
+      "endPlace": "ঢাকা",
+      "endDate": "07-01-2027",
+      "endTime": "21:30",
+      "tourDetails": "তিন দিনের পরিদর্শন সফর।",
+      "expenses": [
+        {
+          "id": "R1",
+          "date": "05-01-2027",
+          "description": "ঢাকা হতে চট্টগ্রাম",
+          "mode": "ট্রেন",
+          "fare": "800",
+          "da": "1000",
+          "other": ""
+        },
+        {
+          "id": "R2",
+          "date": "06-01-2027",
+          "description": "দপ্তর পরিদর্শন",
+          "mode": "সিএনজি",
+          "fare": "350",
+          "da": "1000",
+          "other": "150"
+        },
+        {
+          "id": "R3",
+          "date": "07-01-2027",
+          "description": "চট্টগ্রাম হতে ঢাকা",
+          "mode": "বাস",
+          "fare": "900",
+          "da": "500",
+          "other": ""
+        }
+      ],
+      "advance": "2000",
+      "deduction": "",
+      "deductionNote": ""
+    }
+  ],
+  "settings": {},
+  "activeBillId": null
+}
